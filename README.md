@@ -4,6 +4,8 @@ Play guitar into FL Studio, see every note on the neck, and send the take to the
 
 A VST3 for 64-bit Windows, drawn as a tweed tube amp.
 
+![Miditar](docs/miditar.png)
+
 ## Install
 
 1. Get `Miditar.exe` from the [latest release](../../releases/latest) and run it. It puts the plugin and itself in `C:\Program Files\Common Files\VST3\Miditar`.
