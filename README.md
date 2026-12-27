@@ -40,7 +40,7 @@ You can also drag EXPORT on to FL Studio, which drops it as a MIDI file. Every e
 Needs Rust and the Visual Studio C++ tools.
 
 ```
-git clone --recurse-submodules <this repo>
+git clone --recurse-submodules https://github.com/dayonesonly/miditar
 ./build.ps1
 ```
 
@@ -48,7 +48,7 @@ git clone --recurse-submodules <this repo>
 - `miditar-lab track <wav>` reads a recording. `miditar-lab shot <png> <state>` draws the panel.
 - `bake/` renders the artwork. Only needed when the look changes.
 
-Pushing to `main` tests, builds and releases. The commit message is what people read in the update.
+Pushing to `main` tests, builds and releases to everyone who has Miditar. The commit message is what they read in the update. For work that is not ready, push a branch and open a pull request.
 
 ## Credits
 
