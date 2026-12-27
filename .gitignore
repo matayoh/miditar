@@ -1,0 +1,5 @@
+/target
+/bake/target
+/out
+/dist
+*.log
