@@ -9,7 +9,7 @@ use std::{
     time::Duration,
 };
 
-pub const PAGE: &str = "https://github.com/dayonesonly/miditar";
+pub const PAGE: &str = "https://github.com/matayoh/miditar";
 const BIGGEST: u64 = 200 << 20;
 
 pub fn build() -> u32 {

@@ -40,7 +40,7 @@ You can also drag EXPORT on to FL Studio, which drops it as a MIDI file. Every e
 Needs Rust and the Visual Studio C++ tools.
 
 ```
-git clone --recurse-submodules https://github.com/dayonesonly/miditar
+git clone --recurse-submodules https://github.com/matayoh/miditar
 ./build.ps1
 ```
 
